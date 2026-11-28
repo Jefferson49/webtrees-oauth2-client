@@ -38,6 +38,7 @@ use Jefferson49\Webtrees\Helpers\Functions;
 use Jefferson49\Webtrees\Module\CustomFilesystem\CustomFilesystem;
 use Jefferson49\Webtrees\Module\OAuth2Client\Contracts\AuthorizationProviderInterface;
 use Jefferson49\Webtrees\Module\OAuth2Client\OAuth2Client;
+use Fisharebest\Webtrees\User;
 use Illuminate\Support\Collection;
 
 use Exception;
@@ -241,8 +242,8 @@ class AuthorizationProviderFactory
 	/**
      * Get sign in button labels for a set of users
      *
-     * @param Collection [User]  $users
-     * @param bool               $registration If true, only providers are included, which provide enough user data for a webtrees registration
+     * @param Collection<User>  $users
+     * @param bool              $registration If true, only providers are included, which provide enough user data for a webtrees registration
      *
      *
      * @return array [provider_name => label]
